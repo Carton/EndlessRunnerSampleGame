@@ -14,7 +14,7 @@ MonoBehaviour:
   m_Name: d5b757e4f3f1d324089b3212762f79c6_BundledAssetGroupSchema
   m_EditorClassIdentifier: 
   m_Group: {fileID: 0}
-  m_IncludeInBuild: 1
+  m_IncludeInBuild: 0
   m_BundledAssetProviderType:
     m_AssemblyName: 
     m_ClassName: 

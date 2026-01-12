@@ -1,26 +1,18 @@
 <linker>
   <assembly fullname="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="AdsForMission" preserve="all" />
-    <type fullname="AllLaneObstacle" preserve="all" />
     <type fullname="AssignOutputChannel" preserve="all" />
     <type fullname="Character" preserve="all" />
     <type fullname="CharacterAccessories" preserve="all" />
     <type fullname="Coin" preserve="all" />
-    <type fullname="CoinMagnet" preserve="all" />
-    <type fullname="ExtraLife" preserve="all" />
     <type fullname="HighscoreUI" preserve="all" />
-    <type fullname="Invincibility" preserve="all" />
     <type fullname="MissionEntry" preserve="all" />
     <type fullname="MissionUI" preserve="all" />
-    <type fullname="PatrollingObstacle" preserve="all" />
     <type fullname="PowerupIcon" preserve="all" />
     <type fullname="RandomAnimation" preserve="all" />
     <type fullname="RestartRunning" preserve="all" />
-    <type fullname="Score2Multiplier" preserve="all" />
     <type fullname="ShopItemListItem" preserve="all" />
-    <type fullname="SimpleBarricade" preserve="all" />
     <type fullname="ThemeData" preserve="all" />
-    <type fullname="TrackSegment" preserve="all" />
     <type fullname="ThemeZone" preserve="nothing" serialized="true" />
   </assembly>
   <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
@@ -61,7 +53,6 @@
     <type fullname="UnityEngine.Shader" preserve="all" />
     <type fullname="UnityEngine.SkinnedMeshRenderer" preserve="all" />
     <type fullname="UnityEngine.Sprite" preserve="all" />
-    <type fullname="UnityEngine.SpriteRenderer" preserve="all" />
     <type fullname="UnityEngine.Texture2D" preserve="all" />
     <type fullname="UnityEngine.Transform" preserve="all" />
     <type fullname="UnityEngine.U2D.SpriteAtlas" preserve="all" />
@@ -76,11 +67,7 @@
   </assembly>
   <assembly fullname="UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.BoxCollider" preserve="all" />
-    <type fullname="UnityEngine.CapsuleCollider" preserve="all" />
-    <type fullname="UnityEngine.ConstantForce" preserve="all" />
     <type fullname="UnityEngine.MeshCollider" preserve="all" />
-    <type fullname="UnityEngine.Rigidbody" preserve="all" />
-    <type fullname="UnityEngine.SphereCollider" preserve="all" />
   </assembly>
   <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="UnityEngine.Font" preserve="all" />
