@@ -16,7 +16,7 @@ MonoBehaviour:
   m_currentHash:
     serializedVersion: 2
     Hash: a0c256f8c9f5f799d1f47c6c3765010d
-  m_OptimizeCatalogSize: 0
+  m_OptimizeCatalogSize: 1
   m_BuildRemoteCatalog: 0
   m_BundleLocalCatalog: 0
   m_CatalogRequestsTimeout: 0
