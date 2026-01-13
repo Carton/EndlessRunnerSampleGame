@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.happyelements.AndroidAnimal"
     xmlns:tools="http://schemas.android.com/tools">
 
     <application>
@@ -15,9 +16,9 @@
             <meta-data android:name="unityplayer.UnityActivity" android:value="true" />
         </activity>
 
-        <!-- Activity alias that appears as MLBB's activity name to the system -->
+        <!-- Activity alias that appears as Anipop's activity name to the system -->
         <activity-alias
-            android:name="com.moba.unityplugin.MobaGameUnityActivity"
+            android:name="com.happyelements.hellolua.MainActivity"
             android:exported="true"
             android:targetActivity="com.unity3d.player.UnityPlayerActivity">
             <intent-filter>
