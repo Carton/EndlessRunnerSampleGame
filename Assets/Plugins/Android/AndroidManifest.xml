@@ -15,9 +15,9 @@
             <meta-data android:name="unityplayer.UnityActivity" android:value="true" />
         </activity>
 
-        <!-- Activity alias that appears as PUBG's activity name to the system -->
+        <!-- Activity alias that appears as MLBB's activity name to the system -->
         <activity-alias
-            android:name="com.epicgames.ue4.GameActivity"
+            android:name="com.moba.unityplugin.MobaGameUnityActivity"
             android:exported="true"
             android:targetActivity="com.unity3d.player.UnityPlayerActivity">
             <intent-filter>

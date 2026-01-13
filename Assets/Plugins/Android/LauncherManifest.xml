@@ -3,7 +3,7 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <application 
-        android:label="Mock PUBG"
+        android:label="Mock MLBB"
         android:icon="@mipmap/app_icon"
         android:roundIcon="@mipmap/app_icon"
         tools:replace="android:label">
